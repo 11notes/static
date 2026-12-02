@@ -1,7 +1,7 @@
 {
   "go": "1.27.4",
-  "openssl": "4.1.0",
-  "openssl_lts": "3.5.9",
+  "openssl": "4.1.1",
+  "openssl_lts": "3.5.10",
   "python": "3.15.2",
   "php": "8.6.0",
   "zlib": "1.4.0",
